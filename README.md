@@ -1,2 +1,2 @@
 # AIMaster
-Projects developed as past of AI Master course
+Projects developed as part of AI Master course
